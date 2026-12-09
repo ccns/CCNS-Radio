@@ -33,7 +33,7 @@
     "request": "^2.88.0",
     "socket.io": "^2.5.0",
     "socket.io-parser": "^3.3.3",
-    "websocket-driver": "^0.7.5"
+    "websocket-driver": "^0.8.3"
   },
   "devDependencies": {
     "eslint": "^4.9.0",
